@@ -30,6 +30,9 @@ if (!text.endsWith("-Dad")) {
 if (!text.includes("Your mother says hi")) {
   throw new Error("Mom's hello is not optional");
 }
+if (!text.includes("$400 warning") || !text.includes("Bring it Saturday")) {
+  throw new Error("the diagnosis needs its price tag and its Saturday");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
